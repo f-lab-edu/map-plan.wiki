@@ -1,5 +1,5 @@
 ### Business Rule
 
-- [User](https://github.com/f-lab-edu/map-plan/wiki/User)
+- [Member](https://github.com/f-lab-edu/map-plan/wiki/Member)
 - [Partner](https://github.com/f-lab-edu/map-plan/wiki/Partner)
 - [Plan](https://github.com/f-lab-edu/map-plan/wiki/Plan)
